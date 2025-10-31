@@ -1,0 +1,19 @@
+[
+    {
+        "id": "root",
+        "type": "folder",
+        "name" : "root",
+        "children": [
+            {
+                "id" : "f1",
+                "type": "folder",
+                "name" : "src",
+                "children": [
+                    {"id": "f2", "type": "folder", "name": "components","children":[]},
+                    {"id" : "file1", "type": "file", "name": "index.js", "content" : "console.log('hello');"}
+                ]
+            },
+            {"id" : "readme", "type" : "file", "name" : "REDME.md", "content" : "#Project"}
+        ]
+    }
+]
